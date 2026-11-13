@@ -85,4 +85,4 @@ Installation state in `wamacare_local` is not re-verified here (no live-database
 
 ---
 
-*Module registry is provisional until Phase 5 database restore confirms actual installed modules.*
+*Registry re-verified against `custom_addons/` on 2026-11-13. Phase 5 (database creation) completed on 2026-05-29; the installed list is in "Confirmed Installed" above. The planning matrix at the top still shows TBC; reconciling it is a Phase 12 task (KNOWN_ISSUES #35).*

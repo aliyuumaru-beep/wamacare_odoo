@@ -16,3 +16,4 @@ are summarised in `docs/wamacare/IMPLEMENTATION_HISTORY.md` (reconstructed from 
   KNOWN_ISSUES header date updated, #34 records the accepted bootstrap allowlist limits.
 - G1–G3 round 3 conditions: ROADMAP blockers and risks re-verified, MODULE_REGISTRY lists the ten modules in
   `custom_addons/`, KNOWN_ISSUES #35 (Phase B–C history), #36 (third-party approval trail), #37 (bootstrap tests are central).
+- G1–G3 round 4: MODULE_REGISTRY footer no longer calls the registry provisional.
