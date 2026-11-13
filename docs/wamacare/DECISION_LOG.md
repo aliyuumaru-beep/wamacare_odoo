@@ -116,6 +116,8 @@
 **Alternatives considered:**
 - Keep the CLAUDE.md instructions only. Rejected: proven ineffective.
 
+**Supply chain:** the caller workflow pins the gate to the immutable tag `gate-v1` and passes only the two reviewer secrets (no `secrets: inherit`), per the G3 finding in review round 1. The bootstrap hook rejects compound commands. It is tested in `software-factory-governance/enforcement/tests/test_gov.py`.
+
 **Consequences:** The repository needs a `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY` secret for the reviewers. Code PRs must cite a feature/decision ID that exists in `docs/` (e.g. FEATURE_REGISTRY IDs are not matched yet; use a DEC- entry or extend `work_item_pattern`).
 
 ---

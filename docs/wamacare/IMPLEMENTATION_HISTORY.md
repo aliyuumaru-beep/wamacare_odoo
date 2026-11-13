@@ -99,10 +99,30 @@
 
 **Actions:**
 - Added `.governance.json` (POD-WAMACARE; live DB `wamacare_local`), `.github/workflows/governance.yml`, `.claude/hooks/gov_bootstrap.sh`, `AGENTS.md`
-- DEC-009 recorded; KNOWN_ISSUES #31 (stale history/roadmap) opened
+- DEC-009 recorded; KNOWN_ISSUES #31 opened and mitigated; #32 resolved; #33 (reviewer secret) opened
+- Review round 1 (G1/G2/G3 APPROVED WITH CONDITIONS): conditions addressed. Roadmap and history reconciled, work-item pattern extended, CHANGELOG created, gate pinned to `gate-v1`
 
 ---
 
-## Phases 4-12 — PENDING
+## Phases 4–11 and product phases A–C — reconstructed record (2026-11-13)
 
-*To be documented as each phase is executed.*
+**Status:** Phases 4–11 COMPLETE (2026-05-29). Phase 12 PENDING. Product work has continued under the maturity roadmap.
+
+These entries were not written when the work was done. They are reconstructed from the git history
+(`git log origin/main`) and the CLAUDE.md phase table. Detail lives in the referenced commits and in
+`docs/wamacare/testing/`. See KNOWN_ISSUES #31.
+
+| Date | Commit summary (from git log) |
+|------|-------------------------------|
+| 2026-05-29 | Phases 4–5: Odoo environment setup; fresh Community database (DEC-007) |
+| 2026-05-29 | Phases 6–7: module registry confirmed; data imported via RPC |
+| 2026-05-29 | Phase 8: functional configuration |
+| 2026-05-29 | Phase 10: validation 20/20 PASS · Phase 11: backup/restore drill PASS, RTO 45 s |
+| 2026-05-29 | Product governance system and maturity roadmap; evidence-based capability audit |
+| 2026-05-29 – 05-30 | Phase A.5 operational validation gate; Tier 0 security items; Tier 1 operational foundation |
+| 2026-05-30 | Procurement lifecycle tests and fixes; Tier 2 lifecycles: Phase A 50% production-ready; GOV-007 contracts |
+| 2026-06-01 | Phase B: `wamacare_safeguarding` module (BEN-007 to SAFE-006); performance fix |
+| 2026-06-02 | Consent form upload and enrolment section; Phase C: `wamacare_impact` module (ME-005, ME-006, EXEC-004, EXEC-005) |
+| 2026-06-02 – 06-04 | UI fixes (project list inheritance, KPI views, menus, One2many modes); evidence upload on case notes |
+
+**Phase 12 (final documentation, version tag, handover):** PENDING.

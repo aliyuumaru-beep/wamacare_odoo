@@ -1,6 +1,8 @@
 # ROADMAP.md — WamaCare Implementation Roadmap
 
-**Date:** 2026-05-29 | **Version:** 0.1.0
+**Date:** 2026-11-13 | **Version:** 0.2.0
+
+> Phase statuses reconciled on 2026-11-13 with the CLAUDE.md phase history and git log (KNOWN_ISSUES #31). Product work after Phase 11 follows the product maturity roadmap (`product/PRODUCT_MATURITY_ROADMAP.md`), not this phase table.
 
 ---
 
@@ -13,14 +15,14 @@
 | 1 | Project identity and template positioning | COMPLETE | 2026-05-29 |
 | 2 | Safe backup before work | COMPLETE | 2026-05-29 |
 | 3 | Software Factory structure | COMPLETE | 2026-05-29 |
-| 4 | Local Odoo environment setup | PENDING | — |
-| 5 | Database restore or creation | PENDING | — |
-| 6 | Module detection and installation | PENDING | — |
-| 7 | Data import | PENDING | — |
-| 8 | Functional configuration | PENDING | — |
-| 9 | Roadmap and template governance | PENDING | — |
-| 10 | Testing and validation | PENDING | — |
-| 11 | Backup and restore drill | PENDING | — |
+| 4 | Local Odoo environment setup | COMPLETE | 2026-05-29 |
+| 5 | Database restore or creation | COMPLETE | 2026-05-29 |
+| 6 | Module detection and installation | COMPLETE | 2026-05-29 |
+| 7 | Data import | COMPLETE | 2026-05-29 |
+| 8 | Functional configuration | COMPLETE | 2026-05-29 |
+| 9 | Roadmap and template governance | COMPLETE | 2026-05-29 |
+| 10 | Testing and validation | COMPLETE | 2026-05-29 |
+| 11 | Backup and restore drill | COMPLETE | 2026-05-29 |
 | 12 | Final documentation, GitHub push, handover | PENDING | — |
 
 ---

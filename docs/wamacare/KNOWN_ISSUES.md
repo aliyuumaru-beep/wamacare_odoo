@@ -20,8 +20,9 @@
 | 28 | Bank account not configured for WamaCare | Manual | LOW | OPEN |
 | 29 | Expense demo records (mamacare_expenses.csv) not yet imported | Phase 7 | LOW | OPEN |
 | 30 | wamacare_products.csv not imported (deferred — overlaps mamacare_products.csv) | Phase 7 | LOW | OPEN |
-| 31 | IMPLEMENTATION_HISTORY.md stops at Phase 3 and ROADMAP.md shows Phases 4–12 PENDING, yet CLAUDE.md marks them complete and features (e.g. case-note evidence upload) have shipped. Governance docs are out of sync with the code | Governance | HIGH | OPEN |
-| 32 | `.governance.json` `work_item_pattern` does not match FEATURE_REGISTRY IDs (e.g. BEN-006). Extend it, or cite DEC- entries in PRs | Governance | MEDIUM | OPEN |
+| 31 | IMPLEMENTATION_HISTORY.md stops at Phase 3 and ROADMAP.md shows Phases 4–12 PENDING, yet CLAUDE.md marks them complete and features (e.g. case-note evidence upload) have shipped. Governance docs are out of sync with the code | Governance | HIGH | MITIGATED 2026-11-13: ROADMAP and IMPLEMENTATION_HISTORY reconciled from git log; per-feature detail still thin |
+| 32 | `.governance.json` `work_item_pattern` does not match FEATURE_REGISTRY IDs (e.g. BEN-006). Extend it, or cite DEC- entries in PRs | Governance | MEDIUM | RESOLVED 2026-11-13: pattern now matches FIN/HR/BEN/SAFE/PROG/PROC/ME/DONOR/INV/ENT/ASSET/EXEC-NNN |
+| 33 | `governance / gate` needs a `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY` repo secret. Until it is set, every PR fails the gate | Governance | HIGH | OPEN (sponsor action) |
 
 ---
 
