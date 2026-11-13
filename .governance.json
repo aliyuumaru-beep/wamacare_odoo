@@ -1,0 +1,14 @@
+{
+  "pod": "POD-WAMACARE",
+  "governance_repo": "aliyuumaru-beep/software-factory-governance",
+  "default_branch": "main",
+  "protected_branches": ["main"],
+  "briefing_docs": ["CLAUDE.md", "docs/wamacare/DECISION_LOG.md", "docs/wamacare/IMPLEMENTATION_HISTORY.md", "docs/wamacare/KNOWN_ISSUES.md", "docs/wamacare/ROADMAP.md"],
+  "code_paths": ["custom_addons/", "scripts/"],
+  "required_doc_updates": ["docs/wamacare/IMPLEMENTATION_HISTORY.md"],
+  "spec_sources": ["docs"],
+  "work_item_pattern": "\\b((?:WP|DEC|SPEC|GOV|REQ|AOP)-[A-Z0-9][A-Z0-9_.-]*[A-Z0-9]|WP[0-9]+-[0-9]+)\\b",
+  "live_databases": ["wamacare_local"],
+  "backup_dirs": ["~/Documents/Aliyu/ODOO/Projects/TIKO/WamaCare/backups", "~/OdooFolder/odoo_backups"],
+  "backup_max_age_hours": 6
+}

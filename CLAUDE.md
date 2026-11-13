@@ -162,6 +162,16 @@ python /Users/mac/odoo17/odoo/odoo-bin \
 
 ---
 
+## GOVERNANCE GATEWAY (DEC-009), ENFORCED
+
+> Paths in this file still say `/Users/mac/...`. The machine was migrated on 2026-11-11. The repo is now at
+> `~/Documents/Aliyu/ODOO/Projects/TIKO/WamaCare` and Odoo at `~/OdooFolder/odoo17/odoo`.
+
+- User-level hooks (software-factory-governance `enforcement/`) apply to every Claude session. Run `gov status` and read the briefing docs it lists first.
+- Code needs a work item: `gov start <DEC-/WP-/SPEC- id>`. No spec, no code.
+- Before a push or PR: update `docs/wamacare/IMPLEMENTATION_HISTORY.md`, commit, then run `gov review` (G1/G2/G3 as independent Claude instances). All must approve.
+- `main` requires `governance / gate` for everyone. Changes to the live `wamacare_local` database need a fresh backup and operator confirmation.
+
 ## ISOLATION RULES (CRITICAL)
 
 This project is **strictly isolated** from FamOil and all other Odoo projects.

@@ -93,6 +93,16 @@
 
 ---
 
+## Governance Gateway Onboarding (2026-11-13)
+
+**Status:** COMPLETE (on merge)
+
+**Actions:**
+- Added `.governance.json` (POD-WAMACARE; live DB `wamacare_local`), `.github/workflows/governance.yml`, `.claude/hooks/gov_bootstrap.sh`, `AGENTS.md`
+- DEC-009 recorded; KNOWN_ISSUES #31 (stale history/roadmap) opened
+
+---
+
 ## Phases 4-12 — PENDING
 
 *To be documented as each phase is executed.*
