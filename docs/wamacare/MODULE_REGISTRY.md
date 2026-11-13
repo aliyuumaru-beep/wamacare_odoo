@@ -66,9 +66,22 @@ See DECISION_LOG DEC-007 for full explanation.
 
 ## Custom Addons
 
-| Module | Purpose | Status |
-|--------|---------|--------|
-| None detected at Phase 0 | — | No custom addons found |
+Re-verified against `custom_addons/` on 2026-11-13 (DEC-009 governance reconciliation).
+
+| Module | Version | Origin | Purpose | Status |
+|--------|---------|--------|---------|--------|
+| `wamacare_safeguarding` | 17.0.1.0.0 | WamaCare (custom) | Safeguarding cases, beneficiary access restriction (Phase B: BEN-007 to SAFE-006) | IN REPO, commit `8912d6a` (2026-06-01) |
+| `wamacare_impact` | 17.0.1.0.0 | WamaCare (custom) | Impact/KPI tracking (Phase C: ME-005, ME-006, EXEC-004, EXEC-005) | IN REPO, commit `c293947` (2026-06-02) |
+| `accounting_pdf_reports` | 17.0.1.3 | Odoo Mates (third party, LGPL-3) | Accounting PDF reports | IN REPO since `07e1843`; approval not on record (KNOWN_ISSUES #36) |
+| `om_account_accountant` | 2.0.2 | Odoo Mates (third party, LGPL-3) | Accounting menus for Community | as above |
+| `om_account_asset` | 17.0.1.0.3 | Odoo Mates (third party, LGPL-3) | Asset management | as above |
+| `om_account_budget` | 17.0.1.0 | Odoo Mates (third party, LGPL-3) | Budget management (patched in `4569b63`) | as above |
+| `om_account_daily_reports` | 17.0.1.1 | Odoo Mates (third party, LGPL-3) | Daily accounting reports | as above |
+| `om_account_followup` | 17.0.2.0.4 | Odoo Mates (third party, LGPL-3) | Customer follow-up | as above |
+| `om_fiscal_year` | 17.0.1.2 | Odoo Mates (third party, LGPL-3) | Fiscal years | as above |
+| `om_recurring_payments` | 1.0.0 | Odoo Mates (third party, LGPL-3) | Recurring payments | as above |
+
+Installation state in `wamacare_local` is not re-verified here (no live-database access in this change).
 
 ---
 

@@ -55,12 +55,16 @@ See detailed milestone documents:
 
 ## Known Blockers
 
+Re-verified 2026-11-13. Current blockers:
+
 | # | Blocker | Required Action |
 |---|---------|----------------|
-| 1 | Database not restored | Confirm DB name and restore `mamacare1.dump.zip` |
-| 2 | wamacare.conf not created | Create dedicated Odoo config (Phase 4) |
-| 3 | Module list not confirmed | Inspect database post-restore (Phase 6) |
-| 4 | No custom addons yet | Assess after Phase 5 if any needed |
+| 1 | `governance / gate` has no reviewer secret, so every PR fails it (KNOWN_ISSUES #33) | Sponsor sets `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY`, then confirms one passing gate run before any code PR |
+| 2 | Phase 12 (final documentation, version tag, handover) not started | Plan Phase 12 under a DEC-/WP- item; it closes KNOWN_ISSUES #31 and #35 |
+
+Earlier blockers, all resolved on 2026-05-29: database not restored (fresh Community DB, DEC-007, Phase 5);
+`wamacare.conf` missing (Phase 4); module list unconfirmed (Phase 6); no custom addons (custom modules
+added in Phases B–C, see MODULE_REGISTRY).
 
 ---
 
@@ -68,7 +72,7 @@ See detailed milestone documents:
 
 | Risk | Likelihood | Impact | Mitigation |
 |------|-----------|--------|-----------|
-| Dump incompatible with Odoo 17 | LOW | HIGH | Confirm version before restore; have clean DB fallback |
+| Dump incompatible with Odoo 17 | — | — | RESOLVED 2026-05-29: the dump was Enterprise; a fresh Community DB was built instead (DEC-007) |
 | Data in dump is sensitive | MEDIUM | HIGH | Do not commit dump to Git; document storage separately |
 | FamOil port conflict (8069) | LOW | MEDIUM | Use 8070 for WamaCare |
 | Future laptop loss | MEDIUM | HIGH | GitHub push + offsite backup |

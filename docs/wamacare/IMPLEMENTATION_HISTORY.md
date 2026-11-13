@@ -95,7 +95,7 @@
 
 ## Governance Gateway Onboarding (2026-11-13)
 
-**Status:** COMPLETE (on merge)
+**Status:** IN REVIEW (G1–G3 approved with conditions; awaiting sponsor merge)
 
 **Actions:**
 - Added `.governance.json` (POD-WAMACARE; live DB `wamacare_local`), `.github/workflows/governance.yml`, `.claude/hooks/gov_bootstrap.sh`, `AGENTS.md`

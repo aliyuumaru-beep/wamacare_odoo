@@ -24,6 +24,9 @@
 | 32 | `.governance.json` `work_item_pattern` does not match FEATURE_REGISTRY IDs (e.g. BEN-006). Extend it, or cite DEC- entries in PRs | Governance | MEDIUM | RESOLVED 2026-11-13: pattern now matches FIN/HR/BEN/SAFE/PROG/PROC/ME/DONOR/INV/ENT/ASSET/EXEC-NNN (three or more digits, widened after G1 review round 2) |
 | 33 | `governance / gate` needs a `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY` repo secret. Until it is set, every PR fails the gate | Governance | HIGH | OPEN (sponsor action). Must be set right after merge and the first gate run confirmed before any code PR (G1/G2/G3 round 2) |
 | 34 | The project bootstrap hook (`.claude/hooks/gov_bootstrap.sh`, used only on machines without the gateway) allows `git show`, `git clone <any URL>` and the installer from any directory | Governance | LOW | ACCEPTED 2026-11-13: fence, not a security boundary; compound commands, redirects and substitutions are refused; the `governance / gate` check is the guarantee (SPEC-GOV-ENF-001 §4) |
+| 35 | Phases B–C (`wamacare_safeguarding`, `wamacare_impact`, consent and evidence upload) have no feature-level IMPLEMENTATION_HISTORY entries: no decisions, acceptance criteria or test trace. Tracks the remainder of #31 | Governance | MEDIUM | OPEN: Phase 12 |
+| 36 | The eight Odoo Mates third-party modules in `custom_addons/` have no recorded operator approval (CLAUDE.md requires approval for third-party modules) | Governance | MEDIUM | OPEN: sponsor to approve retrospectively with a DEC- entry, or remove |
+| 37 | `.claude/hooks/gov_bootstrap.sh` is tested only in the governance repo (`enforcement/tests/test_gov.py`, L2 section); this repo has no local regression test. The file is a verbatim template copy | Governance | LOW | ACCEPTED: template changes are tested centrally |
 
 ---
 
