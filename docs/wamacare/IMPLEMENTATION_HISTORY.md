@@ -100,6 +100,7 @@
 **Actions:**
 - Added `.governance.json` (POD-WAMACARE; live DB `wamacare_local`), `.github/workflows/governance.yml`, `.claude/hooks/gov_bootstrap.sh`, `AGENTS.md`
 - DEC-009 recorded; KNOWN_ISSUES #31 opened and mitigated; #32 resolved; #33 (reviewer secret) opened
+- G1–G3 review rounds 1 and 2 (2026-11-13): APPROVED WITH CONDITIONS. Round-2 fixes: DEC-009 consequence text, `work_item_pattern` digits `{3,}`, KNOWN_ISSUES date, #34 (accepted bootstrap limits). Post-merge: #33 secret, then confirm one passing gate run
 - Review round 1 (G1/G2/G3 APPROVED WITH CONDITIONS): conditions addressed. Roadmap and history reconciled, work-item pattern extended, CHANGELOG created, gate pinned to `gate-v1`
 
 ---

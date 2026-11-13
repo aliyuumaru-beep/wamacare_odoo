@@ -23,7 +23,7 @@
   "spec_sources": [
     "docs"
   ],
-  "work_item_pattern": "\\b((?:WP|DEC|SPEC|GOV|REQ|AOP)-[A-Z0-9][A-Z0-9_.-]*[A-Z0-9]|WP[0-9]+-[0-9]+|(?:FIN|HR|BEN|SAFE|PROG|PROC|ME|DONOR|INV|ENT|ASSET|EXEC)-[0-9]{3})\\b",
+  "work_item_pattern": "\\b((?:WP|DEC|SPEC|GOV|REQ|AOP)-[A-Z0-9][A-Z0-9_.-]*[A-Z0-9]|WP[0-9]+-[0-9]+|(?:FIN|HR|BEN|SAFE|PROG|PROC|ME|DONOR|INV|ENT|ASSET|EXEC)-[0-9]{3,})\\b",
   "live_databases": [
     "wamacare_local"
   ],
