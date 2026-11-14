@@ -1,6 +1,6 @@
 # MODULE_REGISTRY.md — WamaCare Odoo Module Registry
 
-**Date:** 2026-05-29 | **Status:** DRAFT — to be confirmed after database restore
+**Date:** 2026-11-13 | **Status:** ACTIVE — custom addons re-verified against `custom_addons/` on 2026-11-13; planning matrix TBC (Phase 12, KNOWN_ISSUES #35)
 
 ---
 
