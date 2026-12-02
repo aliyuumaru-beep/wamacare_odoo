@@ -105,4 +105,21 @@
 
 ---
 
+## DEC-009 — Enforced Software Factory governance gateway
+
+**Date:** 2026-11-13 | **Phase:** Cross-cutting | **Status:** ACCEPTED (on merge)
+
+**Decision:** Adopt the Software Factory enforced governance gateway (software-factory-governance SPEC-GOV-ENF-001 / DEC-013) for POD-WAMACARE. Every Claude Code session (user-level hooks) and every human developer (git hooks) is held to the briefing, branch, no-spec-no-code, live-database (`wamacare_local`) and ship gates. `main` requires the `governance / gate` check, which runs G1/G2/G3 as independent Claude reviewers, under a ruleset with no bypass actors.
+
+**Reason:** A 2026-11-13 audit across all pods found that governance was advisory only and had been bypassed. In this repository, the implementation history and roadmap stopped being maintained after Phase 3 while features continued to ship (see KNOWN_ISSUES #31).
+
+**Alternatives considered:**
+- Keep the CLAUDE.md instructions only. Rejected: proven ineffective.
+
+**Supply chain:** the caller workflow pins the gate to the immutable tag `gate-v1` and passes only the two reviewer secrets (no `secrets: inherit`), per the G3 finding in review round 1. The bootstrap hook rejects compound commands. It is tested in `software-factory-governance/enforcement/tests/test_gov.py`.
+
+**Consequences:** The repository needs a `CLAUDE_CODE_OAUTH_TOKEN` or `ANTHROPIC_API_KEY` secret for the reviewers. Code PRs must cite a feature/decision ID that exists in `docs/` (DEC-/WP-/SPEC- IDs, or FEATURE_REGISTRY IDs such as `BEN-006`: `work_item_pattern` matches FIN/HR/BEN/SAFE/PROG/PROC/ME/DONOR/INV/ENT/ASSET/EXEC followed by three or more digits, see KNOWN_ISSUES #32).
+
+---
+
 *New decisions to be added as phases progress.*
